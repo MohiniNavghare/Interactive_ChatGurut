@@ -1,0 +1,8 @@
+streamlit
+langchian
+Langchain_Community
+Langchain_core
+langchain-text-splitters
+langchain_huggingface
+sentence-transformers
+faiss-cpu
